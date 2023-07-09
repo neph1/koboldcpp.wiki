@@ -14,7 +14,7 @@ Run with --extensions "chroma_db" OR "date_and_time" OR "web_search"
 
 It can run them all, then add a space between each, but their context might be replaced by the following extension.
 
-Then the trick is to make them actually use the tool. Chroma db is easy, since it will look for anything that is currently in the last section of the prompt (after "You:") in the db.
+Then the trick is to make them actually use the tool. Chroma db is easy, since it will look for anything that is currently in the last section of the prompt (after any stop_section) in the db.
 
 The date_and_time extension requires there to be a "### Response:" tag, and then "[date_time]"
 
