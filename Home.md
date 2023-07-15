@@ -17,6 +17,13 @@ Web search likewise requires "### Response:" and then "[search: what_to_search_f
 4. It can describe an image (using clip-interrogator)
 
 It uses the latest prompt after a stop_sequence and looks for an [image:some image]. Ie, you input it.
+Here is an example prompt:
+`### Instruction:`
+`If you are asked to evaluate an image, you can find its description inside "Image contains:[image information]". Use it as a base to write in your own words.`
+
+`Who can you see in [image:test.jpg]? What is he doing?`
+
+`### Response:`
 
 It can currently only (safely) run one 'extension' at a time. (May change if someone actually wants it)
 
