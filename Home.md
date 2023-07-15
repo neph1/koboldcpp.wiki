@@ -1,6 +1,6 @@
 To use this you need to 'make' it. Follow the readme on instructions on how to do that.
 
-This fork is 'gifted' with a few extra abilities. It currently has 3 'extensions'
+This fork is 'gifted' with a few extra abilities. It currently has 4 'extensions'
 
 1. It can ask for the date.
 
