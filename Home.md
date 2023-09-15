@@ -1,4 +1,4 @@
-To use this you need to 'make' it. Follow the readme on instructions on how to do that.
+These features are in the 'extensions' branch.
 
 This fork is 'gifted' with a few extra abilities. It currently has 4 'extensions'
 
